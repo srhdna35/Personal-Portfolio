@@ -4,7 +4,7 @@ import { Mail, Linkedin, MapPin, Github, Send, CheckCircle2, AlertCircle } from 
 
 // Replace this with your own reCAPTCHA v2 Site Key from
 // https://www.google.com/recaptcha/admin/create
-const RECAPTCHA_SITE_KEY = "6LfsuVQtAAAAAJKj0bhEMko9GWvLeM6aRnbMOSiZ";
+const RECAPTCHA_SITE_KEY = "6LcmdV0tAAAAALgZdYqptNeGYTBA4O8xM38viJNk";
 
 declare global {
   interface Window {

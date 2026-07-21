@@ -82,7 +82,7 @@ export function Experience() {
                 <p className="text-sm text-gray-600 mb-4">{exp.period} • {exp.location}</p>
                 <ul className="space-y-2">
                   {exp.achievements.map((achievement, idx) => (
-                    <li key={idx} className="flex items-start gap-2 text-sm text-gray-700">
+                    <li key={idx} className="flex items-start gap-2 text-base text-gray-700">
                       <span className="text-blue-600 mt-1">•</span>
                       <span>{achievement}</span>
                     </li>

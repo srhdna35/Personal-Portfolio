@@ -75,11 +75,11 @@ export function About() {
                   <div className="flex items-start gap-2 mb-2">
                     <Award className="w-5 h-5 text-gold mt-1 flex-shrink-0" />
                     <div>
-                      <h4 className="font-semibold text-gray-900">Best Innovation Award</h4>
-                      <p className="text-sm text-gray-600">ICEC Bangkok, Thailand - Feb 2026</p>
+                      <h4 className="font-semibold text-lg text-gray-900">Best Innovation Award</h4>
+                      <p className="text-base text-gray-600">ICEC Bangkok, Thailand - Feb 2026</p>
                     </div>
                   </div>
-                  <p className="text-sm text-gray-700 ml-7">
+                  <p className="text-base text-gray-700 ml-7">
                     DeafVision - AI Smart Glasses for Deaf Communities
                   </p>
                 </div>
@@ -88,8 +88,8 @@ export function About() {
                   <div className="flex items-start gap-2 mb-2">
                     <Award className="w-5 h-5 text-gold mt-1 flex-shrink-0" />
                     <div>
-                      <h4 className="font-semibold text-gray-900">Best Visual Slides Award</h4>
-                      <p className="text-sm text-gray-600">ICEC Bangkok, Thailand - Feb 2026</p>
+                      <h4 className="font-semibold text-lg text-gray-900">Best Visual Slides Award</h4>
+                      <p className="text-base text-gray-600">ICEC Bangkok, Thailand - Feb 2026</p>
                     </div>
                   </div>
                 </div>
@@ -98,8 +98,8 @@ export function About() {
                   <div className="flex items-start gap-2">
                     <Award className="w-5 h-5 text-orange-500 mt-1 flex-shrink-0" />
                     <div>
-                      <h4 className="font-semibold text-gray-900">Top Rank 8 - CTF Competition</h4>
-                      <p className="text-sm text-gray-600">President University - Apr 2026 & Oct 2025</p>
+                      <h4 className="font-semibold text-lg text-gray-900">Top Rank 8 - CTF Competition</h4>
+                      <p className="text-base text-gray-600">President University - Apr 2026 & Oct 2025</p>
                     </div>
                   </div>
                 </div>
@@ -113,8 +113,8 @@ export function About() {
                   >
                     <Github className="w-5 h-5 text-gray-700 mt-1 flex-shrink-0" />
                     <div>
-                      <h4 className="font-semibold text-gray-900">GitHub Profile</h4>
-                      <p className="text-sm text-blue-600">github.com/srhdna35</p>
+                      <h4 className="font-semibold text-lg text-gray-900">GitHub Profile</h4>
+                      <p className="text-base text-blue-600">github.com/srhdna35</p>
                     </div>
                   </a>
                 </div>

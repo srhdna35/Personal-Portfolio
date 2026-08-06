@@ -2,12 +2,12 @@ import { motion, AnimatePresence } from "motion/react";
 import { useState } from "react";
 import { Code2, Smartphone, BarChart3, GraduationCap, Plane, ArrowUpRight, Github, Lock, Maximize2, X } from "lucide-react";
 
-import projectEduCorp from "../../imports/project-educorp.png";
-import projectPrism from "../../imports/project-prism.png";
-import projectBookingDoctor from "../../imports/project-booking-doctor.png";
-import project16BitEncryption from "../../imports/project-16bit-encryption.png";
-import projectStatisticCalculator from "../../imports/project-statistic-calculator.png";
-import projectTriviliki from "../../imports/project-triviliki.png";
+import projectEduCorp from "@/imports/project-educorp.png";
+import projectPrism from "@/imports/project-prism.png";
+import projectBookingDoctor from "@/imports/project-booking-doctor.png";
+import project16BitEncryption from "@/imports/project-16bit-encryption.png";
+import projectStatisticCalculator from "@/imports/project-statistic-calculator.png";
+import projectTriviliki from "@/imports/project-triviliki.png";
 
 export function Projects() {
   const [selectedImage, setSelectedImage] = useState<number | null>(null);
